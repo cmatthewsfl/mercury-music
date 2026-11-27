@@ -788,5 +788,21 @@ window.MERCURY_PLAYLISTS = [
       "praise",
       "playlist pending"
     ]
+  },
+  {
+    "title": "In His Presence",
+    "category": "Worship",
+    "emoji": "🕊️",
+    "status": "recognized",
+    "description": "15 classic intimate worship songs, in curated order: Sanctuary; As the Deer; I Love You, Lord; Here I Am to Worship; Open the Eyes of My Heart; Draw Me Close; Breathe — Marie Barnett; The Heart of Worship — Matt Redman; You Are My All in All; Above All — Michael W. Smith; Lord, I Lift Your Name on High; Come, Now Is the Time to Worship; Give Thanks — Don Moen; I Could Sing of Your Love Forever; In the Secret. Dedicated playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Lord+prepare+me+to+be+a+sanctuary+as+the+deer+classic+worship+songs",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "classic worship",
+      "quiet",
+      "playlist pending"
+    ]
   }
 ];
