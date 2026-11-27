@@ -665,5 +665,80 @@ window.MERCURY_PLAYLISTS = [
       "gospel",
       "playlist pending"
     ]
+  },
+  {
+    "title": "Contemporary Praise & Worship",
+    "emoji": "🙌",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "30 curated selections. Dedicated playlist pending: CeCe Winans — Believe for It; Elevation Worship — Praise; Maverick City Music — Jireh; Chris Tomlin — How Great Is Our God; Lauren Daigle — Trust in You; Brandon Lake — Gratitude; Kari Jobe — The Blessing; MercyMe — I Can Only Imagine; Hillsong UNITED — Oceans; Michael W. Smith — Agnus Dei; Darlene Zschech — Shout to the Lord; Don Moen — God Will Make a Way; Matt Redman — 10,000 Reasons; Chris Tomlin — Amazing Grace (My Chains Are Gone); Phil Wickham — This Is Amazing Grace; Charity Gayle — Thank You Jesus for the Blood; Sinach — Way Maker; Bethel Music — Goodness of God; Casting Crowns — Who Am I; Rich Mullins — Awesome God; Chris Tomlin — Holy Is the Lord; Matt Redman — Blessed Be Your Name; Hillsong Worship — What a Beautiful Name; Phil Wickham — Living Hope; Elevation Worship — Graves Into Gardens; Cody Carnes — Nothing Else; Kari Jobe — Forever; Pat Barrett — Build My Life; Passion — Even So Come; David Crowder Band — How He Loves.",
+    "url": "https://www.youtube.com/results?search_query=Contemporary%20Praise%20%26%20Worship%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "contemporary praise & worship",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Christian Rock",
+    "emoji": "🎸",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "30 curated selections. Dedicated playlist pending: Third Day — Cry Out to Jesus; Newsboys — He Reigns; TobyMac — Speak Life; Steven Curtis Chapman — Dive; Skillet — Awake and Alive; Skillet — Hero; Switchfoot — Meant to Live; Switchfoot — Dare You to Move; Jars of Clay — Flood; Jars of Clay — Love Song for a Savior; Third Day — Consuming Fire; Third Day — Your Love Oh Lord; Newsboys — God's Not Dead; Newsboys — Breakfast; DC Talk — Jesus Freak; DC Talk — In the Light; Audio Adrenaline — Big House; Audio Adrenaline — Hands and Feet; Kutless — Strong Tower; Kutless — What Faith Can Do; Jeremy Camp — Take You Back; Jeremy Camp — Walk by Faith; Relient K — Be My Escape; Relient K — Who I Am Hates Who I've Been; Petra — Beyond Belief; Petra — This Means War!; Pillar — Fireproof; RED — Breathe Into Me; Thousand Foot Krutch — Courtesy Call; Needtobreathe — Washed by the Water.",
+    "url": "https://www.youtube.com/results?search_query=Christian%20Rock%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "christian rock",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Soulful Gospel",
+    "emoji": "🎹",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "30 curated selections. Dedicated playlist pending: Israel Houghton — You Are Good; Tasha Cobbs Leonard — Break Every Chain; Nicole C. Mullen — Redeemer; Kirk Franklin — I Smile; Mary Mary — Shackles (Praise You); Israel Houghton — Friend of God; Kirk Franklin — Stomp; Kirk Franklin — Love Theory; Kirk Franklin — Imagine Me; Mary Mary — Go Get It; Mary Mary — God in Me; CeCe Winans — Alabaster Box; CeCe Winans — Never Lost; Tasha Cobbs Leonard — You Know My Name; Tasha Cobbs Leonard — For Your Glory; Tamela Mann — Take Me to the King; Tamela Mann — Change Me; Marvin Sapp — Never Would Have Made It; Marvin Sapp — The Best in Me; Donnie McClurkin — Stand; Donnie McClurkin — We Fall Down; Yolanda Adams — Open My Heart; Yolanda Adams — The Battle Is the Lord's; Fred Hammond — No Weapon; Fred Hammond — We're Blessed; Hezekiah Walker — Every Praise; Hezekiah Walker — I Need You to Survive; Mahalia Jackson — Move On Up a Little Higher; Aretha Franklin — Precious Lord Take My Hand; The Clark Sisters — You Brought the Sunshine.",
+    "url": "https://www.youtube.com/results?search_query=Soulful%20Gospel%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "soulful gospel",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Southern Gospel",
+    "emoji": "🕊️",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "30 curated selections. Dedicated playlist pending: Gaither Vocal Band — Because He Lives; Gaither Vocal Band — He Touched Me; Gaither Vocal Band — The King Is Coming; Gaither Vocal Band — There Is a River; Gaither Vocal Band — Alpha and Omega; The Cathedrals — Champion of Love; The Cathedrals — Step Into the Water; The Cathedrals — We Shall See Jesus; The Cathedrals — Boundless Love; The Crabb Family — Through the Fire; The Crabb Family — Please Forgive Me; The Crabb Family — The Reason That I'm Standing; The Isaacs — I Have a Father Who Can; The Isaacs — He Ain't Never Done Me Nothin' but Good; The Martins — The Promise; The Martins — Wherever You Are; The Hoppers — Jerusalem; The Hoppers — Shoutin' Time; Gold City — Midnight Cry; Gold City — I'm Not Giving Up; The Oak Ridge Boys — Jesus Is Coming Soon; The Oak Ridge Boys — Just a Little Talk with Jesus; Alan Jackson — I'll Fly Away; Alan Jackson — In the Garden; Alan Jackson — The Old Rugged Cross; Alan Jackson — What a Friend We Have in Jesus; Randy Travis — Three Wooden Crosses; Randy Travis — Just a Closer Walk with Thee; The Statler Brothers — How Great Thou Art; The Booth Brothers — Look for Me at Jesus' Feet.",
+    "url": "https://www.youtube.com/results?search_query=Southern%20Gospel%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "southern gospel",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Sacred & Contemplative",
+    "emoji": "🕯️",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "30 curated selections. Dedicated playlist pending: Traditional hymn — Be Thou My Vision; Traditional hymn — Abide with Me; Traditional hymn — It Is Well with My Soul; Traditional hymn — Great Is Thy Faithfulness; Traditional hymn — Holy Holy Holy; Traditional hymn — Come Thou Fount of Every Blessing; Traditional hymn — Nearer My God to Thee; Traditional hymn — Jesus Lover of My Soul; Traditional hymn — Fairest Lord Jesus; Traditional hymn — When I Survey the Wondrous Cross; Traditional hymn — O Sacred Head Now Wounded; Traditional hymn — Rock of Ages; Traditional hymn — All Creatures of Our God and King; Traditional hymn — For the Beauty of the Earth; Traditional hymn — Immortal Invisible God Only Wise; Gregorian chant — Salve Regina; Gregorian chant — Veni Creator Spiritus; Gregorian chant — Ubi Caritas; Gregorian chant — Ave Maris Stella; Gregorian chant — Pange Lingua; Taizé — Jesus Remember Me; Taizé — Bless the Lord; Taizé — Stay with Me; Taizé — In the Lord I'll Be Ever Thankful; Taizé — Wait for the Lord; J. S. Bach — Jesu Joy of Man's Desiring; Mozart — Ave Verum Corpus; Gabriel Fauré — Pie Jesu; Thomas Tallis — If Ye Love Me; John Rutter — The Lord Bless You and Keep You.",
+    "url": "https://www.youtube.com/results?search_query=Sacred%20%26%20Contemplative%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "worship",
+      "sacred & contemplative",
+      "playlist pending"
+    ]
   }
 ];
