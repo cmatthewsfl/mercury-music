@@ -804,5 +804,20 @@ window.MERCURY_PLAYLISTS = [
       "quiet",
       "playlist pending"
     ]
+  },
+  {
+    "title": "Amazing Grace — Timeless Hymns",
+    "category": "Worship",
+    "emoji": "🎹",
+    "status": "recognized",
+    "description": "20 traditional hymns, preferred traditional vocals, piano, acoustic guitar and harmonies: Amazing Grace; How Great Thou Art; Blessed Assurance; The Old Rugged Cross; In the Garden; What a Friend We Have in Jesus; It Is Well with My Soul; Just As I Am; Great Is Thy Faithfulness; Sweet Hour of Prayer; I Surrender All; Rock of Ages; Nearer, My God, to Thee; Softly and Tenderly; Jesus Paid It All; Nothing but the Blood; There Is Power in the Blood; I'll Fly Away; When the Roll Is Called Up Yonder; Standing on the Promises. Dedicated playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=amazing+grace+traditional+christian+hymns+vocals+piano",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "traditional hymns",
+      "worship",
+      "playlist pending"
+    ]
   }
 ];
