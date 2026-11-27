@@ -649,5 +649,21 @@ window.MERCURY_PLAYLISTS = [
       "eurodance",
       "playlist pending"
     ]
+  },
+  {
+    "title": "Praise & Worship Mix",
+    "emoji": "🙏",
+    "category": "Worship",
+    "status": "recognized",
+    "description": "Joyful praise and intimate worship. Curated playlist pending: CeCe Winans — Believe for It; Elevation Worship — Praise; Maverick City Music — Jireh; Chris Tomlin — How Great Is Our God; Lauren Daigle — Trust in You; Brandon Lake — Gratitude; Kari Jobe — The Blessing; MercyMe — I Can Only Imagine; Israel Houghton — You Are Good; Tasha Cobbs Leonard — Break Every Chain.",
+    "url": "https://www.youtube.com/results?search_query=contemporary+christian+praise+and+worship+mix+CeCe+Winans+Elevation+Worship",
+    "pinned": false,
+    "tags": [
+      "christian",
+      "praise",
+      "worship",
+      "gospel",
+      "playlist pending"
+    ]
   }
 ];
