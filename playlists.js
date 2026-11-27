@@ -655,7 +655,7 @@ window.MERCURY_PLAYLISTS = [
     "emoji": "🙏",
     "category": "Worship",
     "status": "recognized",
-    "description": "Joyful praise and intimate worship. Curated playlist pending: CeCe Winans — Believe for It; Elevation Worship — Praise; Maverick City Music — Jireh; Chris Tomlin — How Great Is Our God; Lauren Daigle — Trust in You; Brandon Lake — Gratitude; Kari Jobe — The Blessing; MercyMe — I Can Only Imagine; Israel Houghton — You Are Good; Tasha Cobbs Leonard — Break Every Chain.",
+    "description": "Joyful praise and intimate worship. Curated playlist pending: CeCe Winans — Believe for It; Elevation Worship — Praise; Maverick City Music — Jireh; Chris Tomlin — How Great Is Our God; Lauren Daigle — Trust in You; Brandon Lake — Gratitude; Kari Jobe — The Blessing; MercyMe — I Can Only Imagine; Israel Houghton — You Are Good; Tasha Cobbs Leonard — Break Every Chain. Hillsong Worship — Oceans; Michael W. Smith — Agnus Dei; Darlene Zschech — Shout to the Lord; Don Moen — God Will Make a Way; Matt Redman — 10,000 Reasons; Chris Tomlin — Amazing Grace (My Chains Are Gone); Phil Wickham — This Is Amazing Grace; Charity Gayle — Thank You Jesus for the Blood; Sinach — Way Maker; Bethel Music — Goodness of God; Nicole C. Mullen — Redeemer; Third Day — Cry Out to Jesus; Casting Crowns — Who Am I; Newsboys — He Reigns; TobyMac — Speak Life; Kirk Franklin — I Smile; Mary Mary — Shackles (Praise You); Israel Houghton — Friend of God; Rich Mullins — Awesome God; Steven Curtis Chapman — Dive.",
     "url": "https://www.youtube.com/results?search_query=contemporary+christian+praise+and+worship+mix+CeCe+Winans+Elevation+Worship",
     "pinned": false,
     "tags": [
