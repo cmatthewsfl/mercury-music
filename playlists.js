@@ -350,8 +350,7 @@ window.MERCURY_PLAYLISTS = [
       "toby keith",
       "1997"
     ]
-  }
-,
+  },
   {
     "title": "How Do You Like Me Now?!",
     "emoji": "🤠",
@@ -359,9 +358,13 @@ window.MERCURY_PLAYLISTS = [
     "description": "Toby Keith — How Do You Like Me Now?! (1999), full album. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLVDwoO-vHtvU",
     "pinned": false,
-    "tags": ["album", "country", "toby keith", "1999"]
-  }
-,
+    "tags": [
+      "album",
+      "country",
+      "toby keith",
+      "1999"
+    ]
+  },
   {
     "title": "Strait Country",
     "emoji": "🤠",
@@ -369,7 +372,12 @@ window.MERCURY_PLAYLISTS = [
     "description": "George Strait — Strait Country (1981), original album sequence. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLbS7H5dePvl8",
     "pinned": false,
-    "tags": ["album", "country", "george strait", "1981"]
+    "tags": [
+      "album",
+      "country",
+      "george strait",
+      "1981"
+    ]
   },
   {
     "title": "Strait from the Heart",
@@ -378,7 +386,12 @@ window.MERCURY_PLAYLISTS = [
     "description": "George Strait — Strait from the Heart (1982), original album sequence. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLFVognO6JsGY",
     "pinned": false,
-    "tags": ["album", "country", "george strait", "1982"]
+    "tags": [
+      "album",
+      "country",
+      "george strait",
+      "1982"
+    ]
   },
   {
     "title": "Right or Wrong",
@@ -387,7 +400,12 @@ window.MERCURY_PLAYLISTS = [
     "description": "George Strait — Right or Wrong (1983), original album sequence. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLGPAkb3FF06k",
     "pinned": false,
-    "tags": ["album", "country", "george strait", "1983"]
+    "tags": [
+      "album",
+      "country",
+      "george strait",
+      "1983"
+    ]
   },
   {
     "title": "Does Fort Worth Ever Cross Your Mind",
@@ -396,8 +414,13 @@ window.MERCURY_PLAYLISTS = [
     "description": "George Strait — Does Fort Worth Ever Cross Your Mind (1984), original album sequence. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLWk7bd6fPJK4",
     "pinned": false,
-    "tags": ["album", "country", "george strait", "1984"]
-  }  ,
+    "tags": [
+      "album",
+      "country",
+      "george strait",
+      "1984"
+    ]
+  },
   {
     "title": "Something Special",
     "emoji": "🤠",
@@ -405,7 +428,12 @@ window.MERCURY_PLAYLISTS = [
     "description": "George Strait — Something Special (1985), original album sequence. Country album donor.",
     "url": "https://www.youtube.com/playlist?list=PLTRc0cWXPa3E",
     "pinned": false,
-    "tags": ["album", "country", "george strait", "1985"]
+    "tags": [
+      "album",
+      "country",
+      "george strait",
+      "1985"
+    ]
   },
   {
     "title": "Tragic Kingdom",
@@ -581,6 +609,44 @@ window.MERCURY_PLAYLISTS = [
       "angie aparo",
       "the american",
       "2000",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Aquarium",
+    "emoji": "🫧",
+    "category": "Albums",
+    "artist": "Aqua",
+    "year": 1997,
+    "status": "recognized",
+    "description": "Aqua — Aquarium (1997). Full album requested; verified YouTube playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Aqua+Aquarium+full+album",
+    "pinned": false,
+    "tags": [
+      "album",
+      "aqua",
+      "aquarium",
+      "1997",
+      "eurodance",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Aquarius",
+    "emoji": "🫧",
+    "category": "Albums",
+    "artist": "Aqua",
+    "year": 2000,
+    "status": "recognized",
+    "description": "Aqua — Aquarius (2000). Full album requested; verified YouTube playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Aqua+Aquarius+full+album",
+    "pinned": false,
+    "tags": [
+      "album",
+      "aqua",
+      "aquarius",
+      "2000",
+      "eurodance",
       "playlist pending"
     ]
   }
