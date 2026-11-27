@@ -740,5 +740,53 @@ window.MERCURY_PLAYLISTS = [
       "sacred & contemplative",
       "playlist pending"
     ]
+  },
+  {
+    "title": "Forrest Frank — Artist Mix",
+    "category": "Worship",
+    "emoji": "☀️",
+    "artist": "Forrest Frank",
+    "status": "recognized",
+    "description": "Ten selected songs: GOOD DAY; NO LONGER BOUND; UP!; NEVER GET USED TO THIS; GOD IS GOOD; ALWAYS; YOUR WAY'S BETTER; AMEN; SAFE AND SOUND; LIFT MY HANDS. Dedicated playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Forrest%20Frank%20Christian%20music%20mix",
+    "pinned": false,
+    "tags": [
+      "forrest frank",
+      "christian",
+      "praise",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Child of God",
+    "category": "Albums",
+    "emoji": "☀️",
+    "artist": "Forrest Frank",
+    "status": "recognized",
+    "description": "Forrest Frank — Child of God (2024). Full album requested; verified playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Forrest%20Frank%20Child%20of%20God%202024%20full%20album",
+    "pinned": false,
+    "tags": [
+      "forrest frank",
+      "christian",
+      "praise",
+      "playlist pending"
+    ]
+  },
+  {
+    "title": "Child of God II",
+    "category": "Albums",
+    "emoji": "☀️",
+    "artist": "Forrest Frank",
+    "status": "recognized",
+    "description": "Forrest Frank — Child of God II (2025). Full album requested; verified playlist pending.",
+    "url": "https://www.youtube.com/results?search_query=Forrest%20Frank%20Child%20of%20God%20II%202025%20full%20album",
+    "pinned": false,
+    "tags": [
+      "forrest frank",
+      "christian",
+      "praise",
+      "playlist pending"
+    ]
   }
 ];
