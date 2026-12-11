@@ -583,8 +583,8 @@ window.MERCURY_PLAYLISTS = [
     "artist": "Rob Thomas",
     "year": 2025,
     "status": "discovery",
-    "description": "Rob Thomas — All Night Days (2025). YouTube album playlist linked; review track order and availability.",
-    "url": "https://www.youtube.com/playlist?list=PLxA687tYuMWh9SKB3Fg_oijbMoaWyRzMA",
+    "description": "Rob Thomas — All Night Days (2025). All 11 tracks in album order, with five video versions.",
+    "url": "https://www.youtube.com/playlist?list=PLEOkg5tuNq_Y",
     "pinned": false,
     "tags": [
       "album",
